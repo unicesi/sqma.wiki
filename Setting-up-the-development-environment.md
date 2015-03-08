@@ -9,13 +9,13 @@
 * En la ventana que aparece seleccionar JBoss Community-> JBoss AS 7.1
 * Siguiente hasta finalizar. El Nuevo servidor aparece en la vista.
 
-3.Create PostgreSQL 9 JDBC4 driver in JBoss 7.1.1 
+3. Create PostgreSQL 9 JDBC4 driver in JBoss 7.1.1 
 * Descargar el driver (JDBC4) en https://jdbc.postgresql.org/download.html
 * Pegar el archivo en la carpeta standalone/deployments
 * (ver ref: http://stackoverflow.com/questions/12403428/how-to-connect-jboss-as-7-1-1-with-postgresql)
 * Al parecer, también es necesario (para la posterior configuración del datasource) crear la carpeta postgres/main en la ruta modules/org del directorio de instalación de jboss y poner el archivo allí. Generalmente hay que crear esa ruta.
 
-4.Checkout the SVN repository 
+4. Checkout the SVN repository 
 * Tener el plug-in de Maven integration for Eclipse (m2e):
 * Help->Install New Software
 * En work with, seleccionar: Juno - http://download.eclipse.org/releases/juno
