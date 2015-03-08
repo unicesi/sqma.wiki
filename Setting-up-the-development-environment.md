@@ -51,10 +51,13 @@
     ii) You may need to execute the add-user.sh file to create a user in the server. For example julianc/sqma as administrator.
   - Create the file module.xml
   - Follow these instructions: http://blog.xebia.com/2011/07/19/developing-a-jpa-application-on-jboss-as-7/  
-`Name: sqmaDS  
-JNDIName: java:jboss/datasources/sqmaDS  
-url: jdbc:postgresql://localhost:5432/sqma  
-usuario: postgres, clave: postgres`
+```
+Name: sqmaDS
+JNDIName: java:jboss/datasources/sqmaDS
+url: jdbc:postgresql://localhost:5432/sqma
+user: postgres
+password: postgres
+```
 
 9. Compile main Maven project.
 
